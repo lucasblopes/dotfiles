@@ -22,7 +22,6 @@ zle -N clear-screen-and-scrollback
 bindkey '^ ' clear-screen-and-scrollback
 
 ## ALIASES ##
-
 alias p='python3'
 alias f='cd $(fd --type d --hidden --exclude .git --exclude node_module --exclude .cache --exclude .npm --exclude .mozilla --exclude .meteor --exclude .nv | fzf-tmux -p)' 
 alias sb='source ~/.zshrc'
